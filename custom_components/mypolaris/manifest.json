@@ -1,10 +1,12 @@
 {
   "domain": "mypolaris",
   "name": "MyPolaris.ro",
-  "codeowners": ["@romicaiarca"],
+  "codeowners": [
+    "@romicaiarca"
+  ],
   "config_flow": true,
   "documentation": "https://github.com/romicaiarca/MyPolaris",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/romicaiarca/MyPolaris/issues",
-  "version": "2026.6.4"
+  "version": "2026.6.5"
 }

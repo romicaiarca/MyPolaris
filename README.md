@@ -189,3 +189,8 @@ That layout is intentional so the repository can be published directly through H
 ## License
 
 This project is released under the MIT License. See the `LICENSE` file for details.
+## Release download statistics
+
+HACS downloads `mypolaris.zip` from the selected GitHub release. GitHub's release-asset `download_count` provides an approximate adoption indicator. Updates, reinstalls and direct downloads count too; this is **not a count of unique installations or active users**. No usage telemetry is included.
+
+The versioned ZIP contains `custom_components/mypolaris/` for manual installation. The fixed-name HACS ZIP contains the integration files at its root. Existing installations can be downloaded again through HACS without removing their configured integration or entities.

@@ -1,4 +1,6 @@
 {
   "name": "MyPolaris.ro",
-  "country": "RO"
+  "country": "RO",
+  "zip_release": true,
+  "filename": "mypolaris.zip"
 }
