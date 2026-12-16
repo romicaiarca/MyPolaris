@@ -1,5 +1,7 @@
 # MyPolaris.ro
 
+[![HACS package downloads](https://img.shields.io/github/downloads/romicaiarca/MyPolaris/mypolaris.zip?label=HACS%20downloads&displayAssetName=false)](https://github.com/romicaiarca/MyPolaris/releases)
+
 [![Sponsor](https://img.shields.io/badge/Support-GitHub%20Sponsors-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/romicaiarca)
 
 Home Assistant custom integration for MyPolaris.ro, packaged as a standalone HACS repository.
@@ -190,6 +192,8 @@ That layout is intentional so the repository can be published directly through H
 
 This project is released under the MIT License. See the `LICENSE` file for details.
 ## Release download statistics
+
+The **HACS downloads** badge above sums downloads of only the fixed-name HACS ZIP across releases, excluding the versioned manual ZIP and checksum files. Counts begin with the first release that includes this asset; older source-based installations are not backfilled. Badge values may be cached.
 
 HACS downloads `mypolaris.zip` from the selected GitHub release. GitHub's release-asset `download_count` provides an approximate adoption indicator. Updates, reinstalls and direct downloads count too; this is **not a count of unique installations or active users**. No usage telemetry is included.
 
